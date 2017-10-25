@@ -1,3 +1,4 @@
+This is much convenient way to train for the image with tensorflow inception. I did try with darkflow first as I had been getting some issues initially. And after coming back to tensorflow way of training it is charm.
 ```
 $ git clone https://github.com/tensorflow/tensorflow.git
 $ cd ~/tensorflow
